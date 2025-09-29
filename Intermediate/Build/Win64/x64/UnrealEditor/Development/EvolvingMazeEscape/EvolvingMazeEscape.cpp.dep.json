@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "g:\\evolvingmazeescape\\source\\evolvingmazeescape\\evolvingmazeescape.cpp",
+        "ProvidedModule": "",
+        "PCH": "g:\\evolvingmazeescape\\intermediate\\build\\win64\\x64\\evolvingmazeescapeeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "g:\\evolvingmazeescape\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\evolvingmazeescape\\definitions.evolvingmazeescape.h",
+            "g:\\evolvingmazeescape\\source\\evolvingmazeescape\\evolvingmazeescape.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

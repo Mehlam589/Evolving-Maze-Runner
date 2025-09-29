@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "EvolvingMazeEscape",
+			"Path": "..\\Source\\EvolvingMazeEscape.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "EvolvingMazeEscapeEditor",
+			"Path": "..\\Source\\EvolvingMazeEscapeEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "g:\\evolvingmazeescape\\intermediate\\build\\win64\\unrealgame\\inc\\evolvingmazeescape\\uht\\evolvingmazeescapegamemode.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "g:\\evolvingmazeescape\\intermediate\\build\\win64\\x64\\evolvingmazeescape\\shipping\\engine\\sharedpch.engine.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "g:\\evolvingmazeescape\\intermediate\\build\\win64\\x64\\unrealgame\\shipping\\evolvingmazeescape\\definitions.evolvingmazeescape.h",
+            "g:\\evolvingmazeescape\\source\\evolvingmazeescape\\evolvingmazeescapegamemode.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "g:\\evolvingmazeescape\\intermediate\\build\\win64\\unrealgame\\inc\\evolvingmazeescape\\uht\\evolvingmazeescapegamemode.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

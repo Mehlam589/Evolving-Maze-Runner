@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"G:\\EvolvingMazeEscape\\Source\\EvolvingMazeEscape\\EvolvingMazeEscape.Build.cs",
+		"G:\\EvolvingMazeEscape\\Source\\EvolvingMazeEscape.Target.cs",
+		"G:\\EvolvingMazeEscape\\Source\\EvolvingMazeEscapeEditor.Target.cs"
+	],
+	"EngineVersion": "5.4.4"
+}
